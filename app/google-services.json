@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1046871101203",
+    "project_id": "servigarantia-20dcf",
+    "storage_bucket": "servigarantia-20dcf.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1046871101203:android:fc49e0fdbaacd9af5014e6",
+        "android_client_info": {
+          "package_name": "com.nalix.servigarantia"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC6suK65p0nfK5X8xdmSdY1vDokNmCj_-I"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
